@@ -6,6 +6,7 @@ import 'package:app_ventas/src/presentation/responsive/expanded_flexible_page.da
 import 'package:app_ventas/src/presentation/responsive/fractionally_sized_box_page.dart';
 import 'package:app_ventas/src/presentation/responsive/layout_builder_page.dart';
 import 'package:app_ventas/src/presentation/responsive/media_query_page.dart';
+import 'package:app_ventas/src/presentation/responsive/nueva_page.dart';
 import 'package:app_ventas/src/presentation/responsive/orientation_builder_page.dart';
 import 'package:flutter/material.dart';
 
@@ -38,6 +39,8 @@ class MyApp extends StatelessWidget {
         'expanded': (BuildContext context) => ExpandedFlexiblePage(),
         'fractionally': (BuildContext context) => FractionallySizedBoxPage(),
         'aspect': (BuildContext context) => AspectRatioPage(),
+
+        'nuevapage' : (BuildContext context) => NuevaPage(),
       },
     );
   }

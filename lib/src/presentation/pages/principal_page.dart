@@ -32,6 +32,22 @@ class PrincipalPage extends StatelessWidget {
                         const SizedBox(height: 50),
 
                         // 🔹 Botones
+                        
+                        CustomButton(
+                          backgroundColor: Colors.yellow,
+                          textColor: Colors.black,
+                          onPressed: () {
+                            Navigator.pushNamed(context, 'nuevapage');
+                          },
+                          child: CustomText(
+                            text: 'nuevapage',
+                            fontSize: 20,
+                            fontWeight: FontWeight.bold,
+                            color: Colors.black,
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+
                         CustomButton(
                           backgroundColor: Colors.yellow,
                           textColor: Colors.black,
